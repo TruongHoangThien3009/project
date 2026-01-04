@@ -1,0 +1,23 @@
+# Drowsiness Detection System - Requirements
+# Python 3.8+
+
+# Computer Vision
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Data Visualization
+matplotlib>=3.7.0
+
+# Configuration
+PyYAML>=6.0
+
+# Optional: For Jupyter notebooks (if needed)
+# jupyter>=1.0.0
+# notebook>=6.5.0
+
+
+
+
